@@ -13,9 +13,9 @@ Or, selective keys from `query` can be used in the url.
 
 ```javascript
 // adapter
-queryUrlTemplate: '/blog/{category}{/year,month,day}'
+queryUrlTemplate: '/blog/{category}{/year,month,day}{?orderBy,orderDir}'
 
-store.query('post', { category: 'featured', year: 2015, month: 12 });
-// => /blog/featured/2015/12
+store.query('post', { category: 'featured', year: 2015, month: 12, orderBy: 'date', orderDir: 'desc' });
+// => /blog/featured/2015/12?orderBy=date&orderDir=desc
 ```
 
