@@ -1,6 +1,4 @@
 
-### `query` and `queryRecord`
-
 The entire query from `query` can be included in the url with `{?query*}`.
 
 ```javascript
