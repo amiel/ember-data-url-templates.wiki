@@ -6,6 +6,12 @@ defining `buildURL` (as described in [RFC #4](https://github.com/emberjs/rfcs/pu
 Url templates are compiled with [geraintluff/uri-templates](https://github.com/geraintluff/uri-templates),
 which fully implements [RFC 6570](http://tools.ietf.org/html/rfc6570).
 
+## Documentation
+
+* [[Installation / Getting Started|Getting-Started]]
+* [[URI Template Format|URI-Template-Format]]
+* [[Custom `urlSegment`s|Custom-urlSegments]]
+
 ## Example
 
 ```javascript
