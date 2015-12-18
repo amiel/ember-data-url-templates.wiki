@@ -15,7 +15,14 @@ Or, selective keys from `query` can be used in the url.
 // adapter
 queryUrlTemplate: '/blog/{category}{/year,month,day}{?orderBy,orderDir}'
 
-store.query('post', { category: 'featured', year: 2015, month: 12, orderBy: 'date', orderDir: 'desc' });
+store.query('post', {
+  category: 'featured',
+  year: 2015,
+  month: 12,
+  orderBy: 'date',
+  orderDir: 'desc',
+});
+
 // => /blog/featured/2015/12?orderBy=date&orderDir=desc
 ```
 
