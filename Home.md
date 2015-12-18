@@ -10,8 +10,8 @@ which fully implements [RFC 6570](http://tools.ietf.org/html/rfc6570).
 
 * [[Installation / Getting Started|Getting-Started]]
 * [[URI Template Format|URI-Template-Format]]
-* [[Custom `urlSegment`s|Custom-urlSegments]]
-* [[`query` and `queryRecord`|query-and-queryRecord]]
+* [[Custom urlSegments|Custom-urlSegments]]
+* [[query and queryRecord|query-and-queryRecord]]
 
 ## Example
 
