@@ -1,0 +1,1 @@
+TODO: Document how to configure urlSegments, what arguments they receive, and getting the id from snapshots.
