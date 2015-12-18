@@ -25,7 +25,7 @@ The following examples use the following inputs to demonstrate how different inp
 | Expression     | Expansion                        |
 |----------------|----------------------------------|
 | `/photos/{id}` | `/photos/123`                    |
-| `{path}`       | `%2Ffoo%2Fbar                    |
+| `{path}`       | `%2Ffoo%2Fbar`                   |
 | `{list}`       | `red,green,blue`                 |
 | `{object}`     | `category,featured,enabled,true` |
 | `{object*}`    | `category=featured,enabled=true` |
