@@ -1,5 +1,3 @@
-# ember-data-url-templates
-
 ember-data-url-templates is an ember addon to allow building urls with url templates instead of
 defining `buildURL` (as described in [RFC #4](https://github.com/emberjs/rfcs/pull/4)).
 
