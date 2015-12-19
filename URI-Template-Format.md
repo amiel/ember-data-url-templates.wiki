@@ -36,5 +36,9 @@ The following examples use the following inputs to demonstrate how different inp
 | Expression  | Expansion             |
 | ----------- | --------------------- |
 | `{+string}` | `Hello%20World!`      |
-| `{+path}`   | `/foo/bar`           |
-| `{+host}`   | `http://example.com` |
+| `{+path}`   | `/foo/bar`            |
+| `{+host}`   | `http://example.com`  |
+
+### More
+
+TODO: Document at least `/`, `?`, and `&`. Also, mention other options.
