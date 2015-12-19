@@ -8,7 +8,8 @@ which fully implements [RFC 6570](http://tools.ietf.org/html/rfc6570).
 
 * [[Installation / Getting Started|Getting-Started]]
 * [[URI Template Format|URI-Template-Format]]
-* [[Custom urlSegments|Custom-urlSegments]]
+* [[Customizing Request Types|Request Types]]
+* [[Defining Custom urlSegments|Custom-urlSegments]]
 * [[query & queryRecord|query-and-queryRecord]]
 * [[Other Resources|Other-Resources]]
 
