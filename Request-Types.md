@@ -21,7 +21,7 @@ store.query('post', { category: 'featured' }); // /search/posts?category=feature
 
 ## Possible templates
 
-* urlTemplate
+* urlTemplate (default)
 * createRecordUrlTemplate
 * deleteRecordUrlTemplate
 * findAllUrlTemplate
