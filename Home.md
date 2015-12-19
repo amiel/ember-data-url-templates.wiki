@@ -12,7 +12,7 @@ which fully implements [RFC 6570](http://tools.ietf.org/html/rfc6570).
 * [[URI Template Format|URI-Template-Format]]
 * [[Custom urlSegments|Custom-urlSegments]]
 * [[query & queryRecord|query-and-queryRecord]]
-* [[Examples & Blog Posts|examples-and-blogs]]
+* [[Other Resources|Other-Resources]]
 
 ## Example
 
