@@ -1,5 +1,5 @@
 
-* [[Installation / Getting Started|Getting-Started]]
+* [[Getting Started|Getting-Started]]
 * [[URI Template Format|URI-Template-Format]]
 * [[Customizing Request Types|Request Types]]
 * [[Defining Custom urlSegments|Custom-urlSegments]]
