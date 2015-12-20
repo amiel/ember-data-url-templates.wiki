@@ -23,7 +23,7 @@ import ENV from 'app/config/environment';
 import UrlTemplates from 'ember-data-url-templates';
 
 export default DS.RESTAdapter.extend(UrlTemplates, {
-  urlTemplate: '/api/{apiVersion}/{pathForType}{/id}{?category}
+  urlTemplate: '/api/{apiVersion}/{pathForType}{/id}{?category}',
 
   urlSegments: {
     category: function(type, id, snapshot, query) {
