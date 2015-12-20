@@ -37,4 +37,23 @@ export default DS.RESTAdapter.extend(UrlTemplates, {
 });
 ```
 
+### Using Relationships
+
+In order to reference relationship ids, you need to use [the snapshots api](http://emberjs.com/api/data/classes/DS.Snapshot.html).
+
+```javascript
+import DS from 'ember-data';
+import UrlTemplates from 'ember-data-url-templates';
+
+export default DS.RESTAdapter.extend(UrlTemplates, {
+  createRecordUrlTemplate: '/posts/{postId}/comments',
+
+  urlSegments: {
+    postId: function(type, id, snapshot, query) {
+      return snapshot.belongsTo('post', { id: true });
+    },
+  },
+});
+```
+
 
