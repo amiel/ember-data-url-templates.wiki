@@ -10,4 +10,31 @@ All other values come from `query` or `snapshot`, trying `query` first.
 
 ### Custom urlSegments
 
-TODO: Document how to configure urlSegments, what arguments they receive, and getting the id from snapshots.
+If a template value is needed that does not map directly to the default urlSegments, they can be configured in the `urlSegments` attribute. A property of `urlSegments` may be a computed property, or a function.
+
+Functions will receive the following arguments: `type, id, snapshot, query`.
+
+For example:
+
+```javascript
+import Ember from 'ember';
+import DS from 'ember-data';
+import ENV from 'app/config/environment';
+import UrlTemplates from 'ember-data-url-templates';
+
+export default DS.RESTAdapter.extend(UrlTemplates, {
+  urlTemplate: '/api/{apiVersion}/{pathForType}{/id}{?category}
+
+  urlSegments: {
+    category: function(type, id, snapshot, query) {
+      if (query && query.featured) { return "featured"; }
+    },
+
+    apiVersion: Ember.computed(function() {
+      return "v" + ENV.API_VERSION;
+    }),
+  },
+});
+```
+
+
