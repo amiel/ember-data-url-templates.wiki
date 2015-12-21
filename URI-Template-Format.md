@@ -65,7 +65,7 @@ The following examples use the following inputs to demonstrate how different inp
 | Expression     | Expansion           |
 | -------------- | ------------------- |
 | `{/string}`    | `/Hello%20World%21` |
-| `{/undefined}` | ``                  |
+| `{/undefined}` | ` ` (empty string)  |
 | `{/list}`      | `/red,green,blue`   |
 | `{/list*}`     | `/red/green/blue`   |
 | `{/key,id}     | `/abcdef/123`       |
@@ -74,11 +74,11 @@ The following examples use the following inputs to demonstrate how different inp
 
 | Expression      | Expansion                                    |
 | --------------- | -------------------------------------------- |
-| `{?undefined}`  | ``                                           |
+| `{?undefined}`  | ` ` (empty string)                           |
 | `{?key,id}`     | `?key=abcdef&id=123`                         |
 | `{?list}`       | `?red,green,blue`                            |
 | `{?list*}`      | `?v=red&v=green&v=blue`                      |
-| `{?list[]*}     | `?list[]=magenta&list[]=cyan&list[]=yellow`  |
+| `{?list[]*}`    | `?list[]=magenta&list[]=cyan&list[]=yellow`  |
 | `{?query}`      | `?category,featured,enabled,true`            |
 | `{?query*}`     | `?category=featured&enabled=true`            |
 | `{?query*,key}` | `?category=featured&enabled=true&key=abcdef` |
@@ -87,11 +87,11 @@ The following examples use the following inputs to demonstrate how different inp
 
 | Expression      | Expansion                                    |
 | --------------- | -------------------------------------------- |
-| `{&undefined}`  | ``                                           |
+| `{&undefined}`  | ` ` (empty string)                           |
 | `{&key,id}`     | `&key=abcdef&id=123`                         |
 | `{?key}{&id}`   | `?key=abcdef&id=123`                         |
 | `{&list*}`      | `&v=red&v=green&v=blue`                      |
-| `{&list[]*}     | `&list[]=magenta&list[]=cyan&list[]=yellow`  |
+| `{&list[]*}`    | `&list[]=magenta&list[]=cyan&list[]=yellow`  |
 | `{&query*}`     | `&category=featured&enabled=true`            |
 | `{&query*,key}` | `&category=featured&enabled=true&key=abcdef` |
 
