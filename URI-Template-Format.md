@@ -68,7 +68,7 @@ The following examples use the following inputs to demonstrate how different inp
 | `{/undefined}` | ` ` (empty string)  |
 | `{/list}`      | `/red,green,blue`   |
 | `{/list*}`     | `/red/green/blue`   |
-| `{/key,id}     | `/abcdef/123`       |
+| `{/key,id}`    | `/abcdef/123`       |
 
 ### Query Expansion
 
