@@ -12,7 +12,7 @@ All other values come from `query` or `snapshot`, trying `query` first.
 
 If a template value is needed that does not map directly to the default urlSegments, they can be configured in the `urlSegments` attribute. A property of `urlSegments` may be a computed property, or a function.
 
-Functions will receive the following arguments: `type, id, snapshot, query`.
+Functions will receive the following arguments: `type, id, snapshot, query`, and will be called in the context of your adapter (i.e. `this` will be whatever you are mixing `UrlTemplates` into).
 
 For example:
 
