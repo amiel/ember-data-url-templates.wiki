@@ -56,7 +56,7 @@ The following examples use the following inputs to demonstrate how different inp
 
 | Expression  | Expansion             |
 | ----------- | --------------------- |
-| `{+string}` | `Hello%20World!`      |
+| `{+string}` | `Hello World!`        |
 | `{+path}`   | `/foo/bar`            |
 | `{+host}`   | `http://example.com`  |
 
