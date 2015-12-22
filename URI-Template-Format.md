@@ -79,9 +79,9 @@ The following examples use the following inputs to demonstrate how different inp
 | `{?list}`       | `?red,green,blue`                            |
 | `{?list*}`      | `?v=red&v=green&v=blue`                      |
 | `{?list[]*}`    | `?list[]=magenta&list[]=cyan&list[]=yellow`  |
-| `{?query}`      | `?category,featured,enabled,true`            |
-| `{?query*}`     | `?category=featured&enabled=true`            |
-| `{?query*,key}` | `?category=featured&enabled=true&key=abcdef` |
+| `{?object}`      | `?category,featured,enabled,true`            |
+| `{?object*}`     | `?category=featured&enabled=true`            |
+| `{?object*,key}` | `?category=featured&enabled=true&key=abcdef` |
 
 ### Query Continuation
 
@@ -92,8 +92,8 @@ The following examples use the following inputs to demonstrate how different inp
 | `{?key}{&id}`   | `?key=abcdef&id=123`                         |
 | `{&list*}`      | `&v=red&v=green&v=blue`                      |
 | `{&list[]*}`    | `&list[]=magenta&list[]=cyan&list[]=yellow`  |
-| `{&query*}`     | `&category=featured&enabled=true`            |
-| `{&query*,key}` | `&category=featured&enabled=true&key=abcdef` |
+| `{&object*}`     | `&category=featured&enabled=true`            |
+| `{&object*,key}` | `&category=featured&enabled=true&key=abcdef` |
 
 
 ### Other Options
