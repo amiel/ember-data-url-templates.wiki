@@ -45,6 +45,7 @@ The following examples use the following inputs to demonstrate how different inp
 | Expression     | Expansion                        |
 | -------------- | -------------------------------- |
 | `{string}`     | `Hello%20World%21`               |
+| `{string:6}`   | `Hello%20`                       |
 | `/photos/{id}` | `/photos/123`                    |
 | `{path}`       | `%2Ffoo%2Fbar`                   |
 | `{host}`       | `http%3A%2F%2Fexample.com`       |
