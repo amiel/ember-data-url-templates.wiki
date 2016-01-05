@@ -2,7 +2,7 @@ ember-data-url-templates is an ember addon to allow building urls with url templ
 defining `buildURL` (as described in [RFC #4](https://github.com/emberjs/rfcs/pull/4)).
 
 Url templates are compiled with [geraintluff/uri-templates](https://github.com/geraintluff/uri-templates),
-which fully implements [RFC 6570](http://tools.ietf.org/html/rfc6570).
+which fully implements [RFC 6570](http://tools.ietf.org/html/rfc6570) (level 4).
 
 ## Documentation
 
