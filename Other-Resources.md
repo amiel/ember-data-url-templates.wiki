@@ -6,7 +6,7 @@ If you are in the Ember slack community, ask questions about ember-data-url-temp
 
 ### Stack Overflow
 
-Use the [ember-data-url-templates](http://stackoverflow.com/questions/tagged/ember-data-url-templates) tag :)
+Please use the [ember-data-url-templates](http://stackoverflow.com/questions/tagged/ember-data-url-templates) tag :)
 
 ## Blog Posts
 
