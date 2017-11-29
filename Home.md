@@ -32,7 +32,7 @@ export default DS.RESTAdapter.extend(UrlTemplates, {
   urlSegments: {
     userId() {
       return this.get('session.userId'),
-    },
+    }
   }
 });
 ```
